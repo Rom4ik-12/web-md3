@@ -1,5 +1,13 @@
+# Python
 __pycache__/
 *.pyc
-.DS_Store
-index.html
 
+# OS & Folder customization
+.DS_Store
+desktop.ini
+.directory
+.folder-icon.ico
+.folder-icon.svg
+
+# Local tooling
+.claude/

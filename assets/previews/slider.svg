@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 100" width="640" height="100">
+  <rect width="640" height="100" rx="18" fill="#141218" stroke="#2b2833" stroke-width="1"/>
+  <text x="28" y="55" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#d0bcff">MD3 Slider</text>
+
+  <rect x="240" y="40" width="140" height="20" rx="6" fill="#d0bcff">
+    <animate attributeName="width" values="100;260;180;100" dur="4.2s" keyTimes="0;0.4;0.75;1" calcMode="spline" keySplines="0.2 0 0 1;0.2 0 0 1;0.2 0 0 1" repeatCount="indefinite"/>
+  </rect>
+
+  <rect x="348" y="32" width="5" height="36" rx="2.5" fill="#d0bcff">
+    <animate attributeName="x" values="348;508;428;348" dur="4.2s" keyTimes="0;0.4;0.75;1" calcMode="spline" keySplines="0.2 0 0 1;0.2 0 0 1;0.2 0 0 1" repeatCount="indefinite"/>
+  </rect>
+
+  <rect x="361" y="40" width="251" height="20" rx="6" fill="#d0bcff" fill-opacity="0.14">
+    <animate attributeName="x" values="361;521;441;361" dur="4.2s" keyTimes="0;0.4;0.75;1" calcMode="spline" keySplines="0.2 0 0 1;0.2 0 0 1;0.2 0 0 1" repeatCount="indefinite"/>
+    <animate attributeName="width" values="251;91;171;251" dur="4.2s" keyTimes="0;0.4;0.75;1" calcMode="spline" keySplines="0.2 0 0 1;0.2 0 0 1;0.2 0 0 1" repeatCount="indefinite"/>
+  </rect>
+
+  <circle cx="602" cy="50" r="2.8" fill="#d0bcff" fill-opacity="0.5"/>
+</svg>

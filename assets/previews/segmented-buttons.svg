@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 100" width="640" height="100">
+  <defs>
+    <!-- Clip paths so outer corners stay rounded (24px) while inner corners morph 8px <-> 24px -->
+    <clipPath id="seg0-right-half">
+      <rect x="42" y="0" width="42" height="48"/>
+    </clipPath>
+    <clipPath id="seg3-left-half">
+      <rect x="260" y="0" width="42" height="48"/>
+    </clipPath>
+  </defs>
+
+  <rect width="640" height="100" rx="18" fill="#141218" stroke="#2b2833" stroke-width="1"/>
+  <text x="28" y="55" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#d0bcff">MD3 Segmented Buttons</text>
+
+  <g transform="translate(268, 26)" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="500">
+
+    <!-- Segment 1: 8 oz (active during 0..0.22) -->
+    <!-- Outer left semicircle is always 24px -->
+    <path d="M 24 0 H 43 V 48 H 24 A 24 24 0 0 1 0 24 A 24 24 0 0 1 24 0 Z" fill="#544476">
+      <animate attributeName="fill"
+               values="#544476;#544476;#cbbeff;#cbbeff;#cbbeff;#cbbeff;#cbbeff;#cbbeff;#544476"
+               keyTimes="0;0.20;0.25;0.45;0.50;0.70;0.75;0.95;1"
+               dur="8s" repeatCount="indefinite"/>
+    </path>
+    <!-- Inner right corners morph 24 <-> 8 -->
+    <rect x="0" y="0" width="84" height="48" rx="24" fill="#544476" clip-path="url(#seg0-right-half)">
+      <animate attributeName="rx"
+               values="24;24;8;8;8;8;8;8;24"
+               keyTimes="0;0.20;0.25;0.45;0.50;0.70;0.75;0.95;1"
+               calcMode="spline"
+               keySplines="0 0 1 1;0.2 0 0 1;0 0 1 1;0.2 0 0 1;0 0 1 1;0.2 0 0 1;0 0 1 1;0.2 0 0 1"
+               dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="ry"
+               values="24;24;8;8;8;8;8;8;24"
+               keyTimes="0;0.20;0.25;0.45;0.50;0.70;0.75;0.95;1"
+               calcMode="spline"
+               keySplines="0 0 1 1;0.2 0 0 1;0 0 1 1;0.2 0 0 1;0 0 1 1;0.2 0 0 1;0 0 1 1;0.2 0 0 1"
+               dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="fill"
+               values="#544476;#544476;#cbbeff;#cbbeff;#cbbeff;#cbbeff;#cbbeff;#cbbeff;#544476"
+               keyTimes="0;0.20;0.25;0.45;0.50;0.70;0.75;0.95;1"
+               dur="8s" repeatCount="indefinite"/>
+    </rect>
+    <path d="M 18 24.5 L 22.5 29 L 30 20" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="1">
+      <animate attributeName="opacity"
+               values="1;1;0;0;0;0;0;0;1"
+               keyTimes="0;0.20;0.24;0.45;0.50;0.70;0.75;0.96;1"
+               dur="8s" repeatCount="indefinite"/>
+    </path>
+    <text x="51" y="29" text-anchor="middle" fill="#ffffff">8 oz
+      <animate attributeName="x"
+               values="51;51;42;42;42;42;42;42;51"
+               keyTimes="0;0.20;0.25;0.45;0.50;0.70;0.75;0.95;1"
+               calcMode="spline"
+               keySplines="0 0 1 1;0.2 0 0 1;0 0 1 1;0.2 0 0 1;0 0 1 1;0.2 0 0 1;0 0 1 1;0.2 0 0 1"
+               dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="fill"
+               values="#ffffff;#ffffff;#372352;#372352;#372352;#372352;#372352;#372352;#ffffff"
+               keyTimes="0;0.20;0.25;0.45;0.50;0.70;0.75;0.95;1"
+               dur="8s" repeatCount="indefinite"/>
+    </text>
+
+    <!-- Segment 2: 12 oz (active during 0.25..0.45) -->
+    <rect x="88" y="0" width="82" height="48" rx="8" fill="#cbbeff">
+      <animate attributeName="rx"
+               values="8;8;24;24;8;8;8;8;8"
+               keyTimes="0;0.20;0.25;0.45;0.50;0.70;0.75;0.95;1"
+               calcMode="spline"
+               keySplines="0 0 1 1;0.2 0 0 1;0 0 1 1;0.2 0 0 1;0 0 1 1;0.2 0 0 1;0 0 1 1;0.2 0 0 1"
+               dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="ry"
+               values="8;8;24;24;8;8;8;8;8"
+               keyTimes="0;0.20;0.25;0.45;0.50;0.70;0.75;0.95;1"
+               calcMode="spline"
+               keySplines="0 0 1 1;0.2 0 0 1;0 0 1 1;0.2 0 0 1;0 0 1 1;0.2 0 0 1;0 0 1 1;0.2 0 0 1"
+               dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="fill"
+               values="#cbbeff;#cbbeff;#544476;#544476;#cbbeff;#cbbeff;#cbbeff;#cbbeff;#cbbeff"
+               keyTimes="0;0.20;0.25;0.45;0.50;0.70;0.75;0.95;1"
+               dur="8s" repeatCount="indefinite"/>
+    </rect>
+    <path d="M 101 24.5 L 105.5 29 L 113 20" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0">
+      <animate attributeName="opacity"
+               values="0;0;1;1;0;0;0;0;0"
+               keyTimes="0;0.21;0.25;0.45;0.49;0.70;0.75;0.95;1"
+               dur="8s" repeatCount="indefinite"/>
+    </path>
+    <text x="129" y="29" text-anchor="middle" fill="#372352">12 oz
+      <animate attributeName="x"
+               values="129;129;137;137;129;129;129;129;129"
+               keyTimes="0;0.20;0.25;0.45;0.50;0.70;0.75;0.95;1"
+               calcMode="spline"
+               keySplines="0 0 1 1;0.2 0 0 1;0 0 1 1;0.2 0 0 1;0 0 1 1;0.2 0 0 1;0 0 1 1;0.2 0 0 1"
+               dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="fill"
+               values="#372352;#372352;#ffffff;#ffffff;#372352;#372352;#372352;#372352;#372352"
+               keyTimes="0;0.20;0.25;0.45;0.50;0.70;0.75;0.95;1"
+               dur="8s" repeatCount="indefinite"/>
+    </text>
+
+    <!-- Segment 3: 16 oz (active during 0.50..0.70) -->
+    <rect x="174" y="0" width="82" height="48" rx="8" fill="#cbbeff">
+      <animate attributeName="rx"
+               values="8;8;8;8;24;24;8;8;8"
+               keyTimes="0;0.20;0.25;0.45;0.50;0.70;0.75;0.95;1"
+               calcMode="spline"
+               keySplines="0 0 1 1;0.2 0 0 1;0 0 1 1;0.2 0 0 1;0 0 1 1;0.2 0 0 1;0 0 1 1;0.2 0 0 1"
+               dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="ry"
+               values="8;8;8;8;24;24;8;8;8"
+               keyTimes="0;0.20;0.25;0.45;0.50;0.70;0.75;0.95;1"
+               calcMode="spline"
+               keySplines="0 0 1 1;0.2 0 0 1;0 0 1 1;0.2 0 0 1;0 0 1 1;0.2 0 0 1;0 0 1 1;0.2 0 0 1"
+               dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="fill"
+               values="#cbbeff;#cbbeff;#cbbeff;#cbbeff;#544476;#544476;#cbbeff;#cbbeff;#cbbeff"
+               keyTimes="0;0.20;0.25;0.45;0.50;0.70;0.75;0.95;1"
+               dur="8s" repeatCount="indefinite"/>
+    </rect>
+    <path d="M 187 24.5 L 191.5 29 L 199 20" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0">
+      <animate attributeName="opacity"
+               values="0;0;0;0;1;1;0;0;0"
+               keyTimes="0;0.20;0.25;0.46;0.50;0.70;0.74;0.95;1"
+               dur="8s" repeatCount="indefinite"/>
+    </path>
+    <text x="215" y="29" text-anchor="middle" fill="#372352">16 oz
+      <animate attributeName="x"
+               values="215;215;215;215;223;223;215;215;215"
+               keyTimes="0;0.20;0.25;0.45;0.50;0.70;0.75;0.95;1"
+               calcMode="spline"
+               keySplines="0 0 1 1;0.2 0 0 1;0 0 1 1;0.2 0 0 1;0 0 1 1;0.2 0 0 1;0 0 1 1;0.2 0 0 1"
+               dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="fill"
+               values="#372352;#372352;#372352;#372352;#ffffff;#ffffff;#372352;#372352;#372352"
+               keyTimes="0;0.20;0.25;0.45;0.50;0.70;0.75;0.95;1"
+               dur="8s" repeatCount="indefinite"/>
+    </text>
+
+    <!-- Segment 4: 20 oz (active during 0.75..0.95) -->
+    <!-- Outer right semicircle is always 24px -->
+    <path d="M 301 0 H 318 A 24 24 0 0 1 342 24 A 24 24 0 0 1 318 48 H 301 Z" fill="#cbbeff">
+      <animate attributeName="fill"
+               values="#cbbeff;#cbbeff;#cbbeff;#cbbeff;#cbbeff;#cbbeff;#544476;#544476;#cbbeff"
+               keyTimes="0;0.20;0.25;0.45;0.50;0.70;0.75;0.95;1"
+               dur="8s" repeatCount="indefinite"/>
+    </path>
+    <!-- Inner left corners morph 8 <-> 24 -->
+    <rect x="260" y="0" width="82" height="48" rx="8" fill="#cbbeff" clip-path="url(#seg3-left-half)">
+      <animate attributeName="rx"
+               values="8;8;8;8;8;8;24;24;8"
+               keyTimes="0;0.20;0.25;0.45;0.50;0.70;0.75;0.95;1"
+               calcMode="spline"
+               keySplines="0 0 1 1;0.2 0 0 1;0 0 1 1;0.2 0 0 1;0 0 1 1;0.2 0 0 1;0 0 1 1;0.2 0 0 1"
+               dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="ry"
+               values="8;8;8;8;8;8;24;24;8"
+               keyTimes="0;0.20;0.25;0.45;0.50;0.70;0.75;0.95;1"
+               calcMode="spline"
+               keySplines="0 0 1 1;0.2 0 0 1;0 0 1 1;0.2 0 0 1;0 0 1 1;0.2 0 0 1;0 0 1 1;0.2 0 0 1"
+               dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="fill"
+               values="#cbbeff;#cbbeff;#cbbeff;#cbbeff;#cbbeff;#cbbeff;#544476;#544476;#cbbeff"
+               keyTimes="0;0.20;0.25;0.45;0.50;0.70;0.75;0.95;1"
+               dur="8s" repeatCount="indefinite"/>
+    </rect>
+    <path d="M 274 24.5 L 278.5 29 L 286 20" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0">
+      <animate attributeName="opacity"
+               values="0;0;0;0;0;0;1;1;0"
+               keyTimes="0;0.20;0.25;0.45;0.50;0.71;0.75;0.95;0.99"
+               dur="8s" repeatCount="indefinite"/>
+    </path>
+    <text x="301" y="29" text-anchor="middle" fill="#372352">20 oz
+      <animate attributeName="x"
+               values="301;301;301;301;301;301;309;309;301"
+               keyTimes="0;0.20;0.25;0.45;0.50;0.70;0.75;0.95;1"
+               calcMode="spline"
+               keySplines="0 0 1 1;0.2 0 0 1;0 0 1 1;0.2 0 0 1;0 0 1 1;0.2 0 0 1;0 0 1 1;0.2 0 0 1"
+               dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="fill"
+               values="#372352;#372352;#372352;#372352;#372352;#372352;#ffffff;#ffffff;#372352"
+               keyTimes="0;0.20;0.25;0.45;0.50;0.70;0.75;0.95;1"
+               dur="8s" repeatCount="indefinite"/>
+    </text>
+
+  </g>
+</svg>
